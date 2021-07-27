@@ -1,7 +1,7 @@
 ---
 
 <h3 align="center">
-    [Simple Pinball Wiki](Home)
+    <a href="Home">Simple Pinball Wiki</a>
 </h3>
 
 ---
