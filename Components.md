@@ -11,6 +11,4 @@ Components are elements present in the field that the user is able to directly o
 |<img src="https://github.com/lluckymou/simple-pinball/blob/main/Game/Components/plunger.png?raw=true" height="80"> | [Plunger](Plunger) | Yes | No
 |<img src="https://github.com/lluckymou/simple-pinball/blob/main/Game/Components/slingshot.png?raw=true" height="80"> | [Slingshot](Slingshot) | No | Yes (25)
 
----
-
 *How much a component increments your score BEFORE multiplying by the multiplier.
