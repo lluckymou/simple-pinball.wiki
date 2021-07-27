@@ -1,7 +1,7 @@
 ---
 
 <h3 align="center">
-    Simple Pinball Wiki
+    [Simple Pinball Wiki](Home)
 </h3>
 
 ---
