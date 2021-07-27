@@ -8,8 +8,9 @@
 
 ## [Components](Components)
 
-<img align="center" height="100" src="https://github.com/lluckymou/simple-pinball/blob/main/Game/Components/bumper.png?raw=true">
-<br>
+<p align="center">
+<img height="100" src="https://github.com/lluckymou/simple-pinball/blob/main/Game/Components/bumper.png?raw=true">
+</p>
 
 - [Ball](Ball)
 - [Bumper](Bumper)
@@ -21,8 +22,11 @@
 ---
 
 ## [Achievements](Achievements)
-<img align="center" height="50" src="https://github.com/lluckymou/simple-pinball/raw/main/Assets/UI/Achievements/icons8-beach-80.png?raw=true">
-<br><br>
+
+<p align="center">
+<img height="50" src="https://github.com/lluckymou/simple-pinball/blob/main/Assets/UI/Achievements/icons8-cards-80.png?raw=true">
+</p>
+<br>
 
 - [Getting Started](GettingStarted)
 - [Survivalist](Survivalist)
@@ -41,8 +45,11 @@
 ---
 
 ## [Items](Items)
-<img align="center" height="50" src="https://github.com/lluckymou/simple-pinball/blob/main/Assets/UI/Items/angel-wings.png?raw=true">
-<br><br>
+
+<p align="center">
+<img height="50" src="https://github.com/lluckymou/simple-pinball/blob/main/Assets/UI/Items/angel-wings.png?raw=true">
+</p>
+<br>
 
 - [Fireball](Fireball)
 - [Water Droplet](WaterDroplet)
